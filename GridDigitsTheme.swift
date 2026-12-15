@@ -37,6 +37,8 @@ private let gGd = GdBus()
 private let GD_HALF: Double = 6.0
 private let GD_TOP: Double = 3.20
 private let GD_TILE: Double = 2.0
+// 地板网格间距：0.75 m → -6 至 6 共 17 条纵横线，与墙脚对齐
+private let GD_GRID: Double = 0.75
 
 // MARK: - 摄像机与投影
 
@@ -449,7 +451,7 @@ public func drawGridDigitsTheme(
 
     // 时速 -> 三位数字（15 -> 015）
     let speed = dMax(0.0, ctx.s.speedKmh)
-    let vv = iClamp(roundInt(speed), 0, 999)
+    let vv = roundInt(dClamp(speed, 0.0, 999.0))
     let dH = vv / 100
     let dT = (vv - dH * 100) / 10
     let dU = vv - dH * 100 - dT * 10

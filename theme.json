@@ -7,7 +7,7 @@
   "description": "纯代码主题，不使用任何贴图。场景是一间只有网格地板、空白墙壁与天花板的房间，正中悬浮三枚真正的 3D 七段数字，显示当前时速（如 15 码显示 015）。摄像机以数字为中心，左转 45 度、回中、右转 45 度循环，镜头转动时能看到数字真实的厚度、侧面与透视收缩。",
   "author": "yuyaojinyu",
   "authorUrl": "https://github.com/yuyaojinyu",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.6.8",
   "license": "GPL-3.0-only",
   "appearance": "dark",
